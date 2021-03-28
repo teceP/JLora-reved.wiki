@@ -1,6 +1,6 @@
 # Usage Guide
 The following article gives some short instructions about, how to use JLora to communicate with other users.<br>
-There are also a few commands, which can be executed while JLora is running, which can get discovered in the [commands section](#Commands) .
+There are also a few commands, which can be executed while JLora is running, which can get discovered in the [commands](#Commands) section.
 
 # Start
 0. Navigate into the .jar's directory.<br>
