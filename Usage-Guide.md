@@ -1,7 +1,7 @@
 # Usage Guide
 The following article gives some short instructions about, how to use JLora to communicate with other users.<br>
-There are also a few commands, which can be executed while JLora is running, which can get discovered in the [commands](#Commands) section.
-Your terminal background color should be dark to show everything correctly. Otherwise, bright Loggeroutputs could "disappear".
+There are also a few commands, which can be executed while JLora is running, which can get discovered in the [commands](#Commands) section.<br>
+Your terminal background color should be dark to show everything correctly. Otherwise, bright Loggeroutputs could "disappear".<br>
 
 # Start
 0. Navigate into the .jar's directory.<br>
