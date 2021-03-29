@@ -73,3 +73,9 @@ You can type following commands into the command terminal:
 </tr>
   </tbody>
 </table>
+
+# Extensions
+
+## Filters
+
+## PropertyChangeSupports
