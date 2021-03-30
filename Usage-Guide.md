@@ -85,12 +85,11 @@ To apply the filter, search for the ```void setFilters(JLoraModel jLoraModel)```
 Add the filter like so: ```jLoraModel.getFilters().add(new MyNewFilter());```
 
 ## PropertyChangeSupports
-Following classes do PropertyChangeSupport: ```SerialPortInput```, ```UserInput```, ```Messenger```.
-Listeners for each class can be added and removed from everywhere, in every situation, since each class is implemented as a singleton object.
-Listeners must implement the ```PropertyChangeListener``` interface, which defines the method ```void propertyChange(PropertyChangeEvent evt)```.
+Following classes do PropertyChangeSupport: ```SerialPortInput```, ```UserInput```, ```Messenger```.<br>
+Listeners for each class can be added and removed from everywhere, in every situation, since each class is implemented as a singleton object.<br>
+Listeners must implement the ```PropertyChangeListener``` interface, which defines the method ```void propertyChange(PropertyChangeEvent evt)```.<br>
 
-Here are the PropertyChangeEvent objects, which gets delivered:
-```Messenger``` new PropertyChangeEvent(this, routeX.getFlag().name(), new RouteX.Disposable(), routeX);
+Here are the PropertyChangeEvent objects, which gets delivered:<br>
 <table>
   <thead>
     <tr>
