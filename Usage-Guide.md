@@ -112,7 +112,7 @@ Here are the PropertyChangeEvent objects, which gets delivered:<br>
       <td>SerialPortInput.class</td>
      <td>"serialInput"</td>
       <td>Empty String</td>
-     <td>New received String</td>>
+     <td>New received String</td>
 </tr>
 <tr>
       <td>UserInput</td>
