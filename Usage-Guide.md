@@ -125,4 +125,5 @@ Here are the PropertyChangeEvent objects, which gets delivered:<br>
   </tbody>
 </table>
 
-
+A possible and easy to implement extension could be a chat history/record, where you can store outgoing RouteX.Message objects from the UserInput, wait<br> for a matching RouteX.Acknowledge object from the Messenger and store both in a chat model.<br>
+Another extension could be a analysis about the network traffic. Just register in all PropertyChangeSupports and collect what you need. :)<br>
