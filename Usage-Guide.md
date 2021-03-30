@@ -77,5 +77,53 @@ You can type following commands into the command terminal:
 # Extensions
 
 ## Filters
+You can create and apply new filters, which gets applied before an RouteX object is distributed to a specific handler:<br>
+Your new filter needs to implement the ```Filterable``` interface, which defines the method ```RouteX filter(RouteX r)```<br>
+If you dont want the RouteX object to be distributed, just return an new RouteX.Disposable object.<br>
+
+To apply the filter, search for the ```void setFilters(JLoraModel jLoraModel)``` method in the Initializer class.<br>
+Add the filter like so: ```jLoraModel.getFilters().add(new MyNewFilter());```
 
 ## PropertyChangeSupports
+Following classes do PropertyChangeSupport: ```SerialPortInput```, ```UserInput```, ```Messenger```.
+Listeners for each class can be added and removed from everywhere, in every situation, since each class is implemented as a singleton object.
+Listeners must implement the ```PropertyChangeListener``` interface, which defines the method ```void propertyChange(PropertyChangeEvent evt)```.
+
+Here are the PropertyChangeEvent objects, which gets delivered:
+```Messenger``` new PropertyChangeEvent(this, routeX.getFlag().name(), new RouteX.Disposable(), routeX);
+<table>
+  <thead>
+    <tr>
+      <th>Class</th>
+      <th>getSource()</th>
+<th>getPropertyName()</th>
+<th>getOldValue()</th>
+<th>getNewValue()</th>
+    </tr>
+  </thead>
+  <tbody>
+<tr>
+      <td>Messenger</td>
+      <td>Messenger.class</td>
+     <td>RouteFlag.name() e.g. REPLY, REQUEST, ...</td>
+      <td>new RouteX.Disposable()</td>
+     <td>New received RouteX.Reply or RouteX.Acknowledge</td>
+</tr>
+<tr>
+          <td>SerialPortInput</td>
+      <td>SerialPortInput.class</td>
+     <td>"serialInput"</td>
+      <td>Empty String</td>
+     <td>New received String</td>>
+</tr>
+<tr>
+      <td>UserInput</td>
+      <td>UserInput.class</td>
+     <td>"userInput"</td>
+      <td>new RouteX.Disposable()</td>
+     <td>New user created RouteX.Message</td>
+</tr>
+  </tbody>
+</table>
+
+
