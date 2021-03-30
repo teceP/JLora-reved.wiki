@@ -18,7 +18,6 @@ Now you can insert a message.<br>
 
 # Commands
 You can type following commands into the command terminal:
-
 <table>
   <thead>
     <tr>
